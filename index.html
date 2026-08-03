@@ -32,6 +32,15 @@
   a{color:inherit;}
   .wrap{max-width:1080px; margin:0 auto; padding:0 28px;}
 
+  .about-text{
+    font-size:17px;
+    color:var(--ink-dim);
+    max-width:700px;
+    line-height:1.7;
+  }
+  .cv-btn{ border-color:var(--coral); color:var(--coral); }
+  .cv-btn:hover{ background:var(--coral); color:#1a0e08; border-color:var(--coral); }
+
   /* NAV */
   .topnav{
     position:sticky; top:0; z-index:20;
@@ -158,8 +167,8 @@
   }
   .app-grid{
     display:grid;
-    grid-template-columns:repeat(auto-fill, minmax(150px,1fr));
-    gap:22px;
+    grid-template-columns:repeat(auto-fill, minmax(210px,1fr));
+    gap:20px;
   }
   .app-icon{
     background:var(--tile);
@@ -236,6 +245,7 @@
       <a href="#skills">Toolkit</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
+      <a href="cv.pdf" target="_blank" rel="noopener" style="color:var(--coral);">CV ↓</a>
     </div>
   </div>
 </nav>
@@ -248,17 +258,30 @@
 
     <div class="stat-row">
       <div class="stat"><b>14</b><span>Apps shipped</span></div>
-      <div class="stat"><b>3+</b><span>Years in Flutter</span></div>
+      <div class="stat"><b>5+</b><span>Years in Flutter</span></div>
       <div class="stat"><b>2</b><span>Platforms — iOS &amp; Android</span></div>
     </div>
 
     <div class="contact-row">
       <a class="btn primary" href="tel:+971556423655">📞 Call +971 55 642 3655</a>
       <a class="btn" href="https://wa.me/971556423655" target="_blank" rel="noopener">WhatsApp me</a>
+      <a class="btn cv-btn" href="cv.pdf" target="_blank" rel="noopener">📄 Download CV</a>
       <a class="btn" href="#work">View apps ↓</a>
     </div>
   </div>
 </header>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">00</span>
+      <div>
+        <div class="section-title">About</div>
+      </div>
+    </div>
+    <p class="about-text">I'm a Flutter developer based in Dubai with 5+ years turning ideas into apps that real people use every day — from fitness trackers syncing with wearables, to e-commerce stores, to religious learning platforms streaming to thousands of users. I care about clean state management, smooth offline behaviour, and shipping things that actually reach the App Store and Play Store, not just prototypes. Currently building and maintaining the Let's Organic shopping app in Dubai, and open to freelance or contract Flutter work alongside it.</p>
+  </div>
+</section>
 
 <section class="section" id="skills">
   <div class="wrap">
@@ -302,7 +325,7 @@
         <div class="app-icon">
           <div class="app-badge">O</div>
           <div class="app-name">Let's Organic</div>
-          <div class="app-desc">Organic grocery e-commerce app for UAE shoppers — catalog, cart, delivery. Current role.</div>
+          <div class="app-desc">Organic grocery e-commerce app for UAE shoppers — catalog, cart, delivery.</div>
           <div class="app-tags"><span class="tag">Flutter</span><span class="tag">E-commerce</span><span class="tag">In-app purchase</span></div>
           <div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.logicsyard.letsorganic" target="_blank">Play Store</a></div>
         </div>
@@ -422,7 +445,59 @@
       <div>
         <div class="exp-role">IT / Mobile App Developer</div>
         <div class="exp-co">Let's Organic — Dubai, UAE</div>
-        <div class="exp-desc">Building and maintaining the Let's Organic Flutter shopping app alongside IT support duties.</div>
+        <div class="exp-desc">Developing and maintaining the Let's Organic Flutter shopping app alongside IT support duties.</div>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-date">Apr 2024 — Feb 2026</div>
+      <div>
+        <div class="exp-role">Freelance Flutter Developer</div>
+        <div class="exp-co">Independent — Pakistan &amp; UAE clients</div>
+        <div class="exp-desc">Delivered freelance projects including Aweliv and Hachzek, managing full delivery from requirements through App Store &amp; Play Store submission.</div>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-date">Oct 2021 — Apr 2024</div>
+      <div>
+        <div class="exp-role">Senior Flutter Developer</div>
+        <div class="exp-co">Al-Burraq Technologies — Lahore, Pakistan</div>
+        <div class="exp-desc">Led development of Vertex Inspector and Thrive; contributed to NF1 and Snifx. Owned complex UI implementation, performance optimisation, and clean architecture.</div>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-date">Sep 2020 — Oct 2021</div>
+      <div>
+        <div class="exp-role">Flutter Developer</div>
+        <div class="exp-co">House Of Solutions — Lahore, Pakistan</div>
+        <div class="exp-desc">Built a customer-facing e-commerce app with custom widgets and animations; mentored junior developers.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="education">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">04</span>
+      <div>
+        <div class="section-title">Education &amp; Certifications</div>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div class="exp-date">Oct 2015 — Oct 2019</div>
+      <div>
+        <div class="exp-role">Bachelor's Degree in Information Technology</div>
+        <div class="exp-co">University of Education, Lahore, Pakistan</div>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div class="exp-date">Certificate</div>
+      <div>
+        <div class="exp-role">Project Management</div>
+        <div class="exp-co">Google</div>
       </div>
     </div>
   </div>
