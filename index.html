@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mazhar — Flutter Mobile App Developer</title>
+<style>
+  :root{
+    --bg:#161b1f;
+    --bg-soft:#1d2329;
+    --tile:#232a31;
+    --tile-hi:#2a333b;
+    --ink:#e9edf0;
+    --ink-dim:#9aa7ad;
+    --accent:#5eead4;
+    --accent-soft:#5eead422;
+    --coral:#ff9166;
+    --line:#323b42;
+    --mono:'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+    --sans:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --display:'Space Grotesk', var(--sans);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--sans);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 28px;}
+
+  /* NAV */
+  .topnav{
+    position:sticky; top:0; z-index:20;
+    background:rgba(22,27,31,0.88);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .topnav-inner{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 28px;
+  }
+  .brand{ font-family:var(--display); font-weight:700; font-size:15px; letter-spacing:.01em;}
+  .nav-links{ display:flex; gap:26px; }
+  .nav-links a{
+    font-family:var(--mono); font-size:12.5px; text-decoration:none;
+    color:var(--ink-dim); text-transform:uppercase; letter-spacing:.06em;
+    transition:color .15s ease;
+  }
+  .nav-links a:hover{ color:var(--accent); }
+  @media (max-width:520px){ .nav-links{ gap:14px; } .nav-links a{ font-size:11px; } }
+
+  /* HERO */
+  header.hero{
+    padding:88px 0 64px;
+    border-bottom:1px solid var(--line);
+    position:relative;
+    overflow:hidden;
+  }
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:13px;
+    color:var(--accent);
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    margin-bottom:18px;
+    display:flex; align-items:center; gap:10px;
+  }
+  .eyebrow::before{
+    content:'';
+    width:8px; height:8px; border-radius:50%;
+    background:var(--accent);
+    box-shadow:0 0 0 4px var(--accent-soft);
+  }
+  h1{
+    font-family:var(--display);
+    font-weight:700;
+    font-size:clamp(38px, 6vw, 68px);
+    line-height:1.03;
+    letter-spacing:-0.02em;
+    max-width:780px;
+  }
+  h1 .hl{color:var(--accent);}
+  .tagline{
+    margin-top:22px;
+    max-width:600px;
+    font-size:18px;
+    color:var(--ink-dim);
+  }
+  .stat-row{
+    display:flex; gap:36px; flex-wrap:wrap;
+    margin-top:44px;
+  }
+  .stat b{
+    font-family:var(--display);
+    font-size:32px;
+    display:block;
+    color:var(--ink);
+  }
+  .stat span{
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--ink-dim);
+    text-transform:uppercase;
+    letter-spacing:.08em;
+  }
+  .contact-row{
+    display:flex; gap:14px; flex-wrap:wrap;
+    margin-top:40px;
+  }
+  .btn{
+    font-family:var(--mono);
+    font-size:13px;
+    padding:11px 18px;
+    border-radius:8px;
+    border:1px solid var(--line);
+    text-decoration:none;
+    transition:all .18s ease;
+    display:inline-flex; align-items:center; gap:8px;
+  }
+  .btn.primary{ background:var(--accent); color:#0c1a18; border-color:var(--accent); font-weight:600;}
+  .btn.primary:hover{ background:#7ff2dc; }
+  .btn:not(.primary):hover{ border-color:var(--accent); color:var(--accent); }
+
+  /* SECTION LABEL */
+  .section{ padding:72px 0; border-bottom:1px solid var(--line); }
+  .section-head{ display:flex; align-items:baseline; gap:16px; margin-bottom:40px; }
+  .section-num{ font-family:var(--mono); color:var(--accent); font-size:14px; }
+  .section-title{ font-family:var(--display); font-size:30px; font-weight:700; }
+  .section-sub{ color:var(--ink-dim); font-size:15px; margin-top:8px; max-width:560px; }
+
+  /* SKILLS */
+  .skill-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(150px,1fr));
+    gap:12px;
+  }
+  .skill-chip{
+    font-family:var(--mono);
+    font-size:13px;
+    background:var(--tile);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 14px;
+    color:var(--ink-dim);
+  }
+  .skill-chip b{ color:var(--ink); font-weight:600; display:block; margin-bottom:2px; font-family:var(--sans);}
+
+  /* APP GRID — home-screen concept */
+  .phone-frame{
+    background:var(--bg-soft);
+    border:1px solid var(--line);
+    border-radius:28px;
+    padding:28px;
+  }
+  .app-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(150px,1fr));
+    gap:22px;
+  }
+  .app-icon{
+    background:var(--tile);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:18px 16px;
+    cursor:default;
+    transition:transform .18s ease, background .18s ease, border-color .18s ease;
+    display:flex; flex-direction:column; gap:10px; min-height:150px;
+  }
+  .app-icon:hover{
+    transform:translateY(-4px);
+    background:var(--tile-hi);
+    border-color:var(--accent);
+  }
+  .app-badge{
+    width:42px; height:42px;
+    border-radius:12px;
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--display); font-weight:700; font-size:17px;
+    color:#0c1a18;
+    background:var(--accent);
+  }
+  .app-icon:nth-child(3n+2) .app-badge{ background:var(--coral); }
+  .app-icon:nth-child(3n) .app-badge{ background:#b39ddb; }
+  .app-name{ font-family:var(--display); font-weight:600; font-size:15.5px; }
+  .app-desc{ font-size:12.5px; color:var(--ink-dim); flex-grow:1; }
+  .app-tags{ display:flex; flex-wrap:wrap; gap:5px; }
+  .tag{
+    font-family:var(--mono); font-size:10px;
+    background:var(--bg); border:1px solid var(--line);
+    color:var(--ink-dim); padding:3px 7px; border-radius:5px;
+  }
+  .app-links{ display:flex; gap:10px; margin-top:2px; }
+  .app-links a{
+    font-family:var(--mono); font-size:11px; color:var(--accent);
+    text-decoration:none; border-bottom:1px dotted var(--accent);
+  }
+
+  /* EXPERIENCE */
+  .exp-item{
+    display:grid; grid-template-columns:160px 1fr; gap:24px;
+    padding:22px 0; border-top:1px solid var(--line);
+  }
+  .exp-item:first-child{ border-top:none; }
+  .exp-date{ font-family:var(--mono); font-size:12.5px; color:var(--accent); }
+  .exp-role{ font-family:var(--display); font-weight:600; font-size:17px; margin-bottom:4px;}
+  .exp-co{ color:var(--ink-dim); font-size:13.5px; margin-bottom:8px; }
+  .exp-desc{ font-size:14px; color:var(--ink-dim); max-width:560px;}
+
+  footer{
+    padding:56px 0 70px;
+    text-align:center;
+  }
+  footer .big{
+    font-family:var(--display); font-weight:700; font-size:clamp(26px,4vw,40px);
+    margin-bottom:20px;
+  }
+  footer .contact-row{ justify-content:center; }
+  footer .foot-note{ margin-top:44px; font-family:var(--mono); font-size:12px; color:var(--ink-dim);}
+
+  @media (max-width:560px){
+    .exp-item{ grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="wrap topnav-inner">
+    <span class="brand">Mazhar Hussain</span>
+    <div class="nav-links">
+      <a href="#work">Apps</a>
+      <a href="#skills">Toolkit</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Available for freelance &amp; contract work</div>
+    <h1>Mazhar builds <span class="hl">Flutter</span> apps that ship to real users, on real store shelves.</h1>
+    <p class="tagline">Mobile app developer based in Dubai — 3+ years shipping cross-platform apps across fitness, health, e-commerce, inspections, and media, from first line of code to App Store approval.</p>
+
+    <div class="stat-row">
+      <div class="stat"><b>14</b><span>Apps shipped</span></div>
+      <div class="stat"><b>3+</b><span>Years in Flutter</span></div>
+      <div class="stat"><b>2</b><span>Platforms — iOS &amp; Android</span></div>
+    </div>
+
+    <div class="contact-row">
+      <a class="btn primary" href="tel:+971556423655">📞 Call +971 55 642 3655</a>
+      <a class="btn" href="https://wa.me/971556423655" target="_blank" rel="noopener">WhatsApp me</a>
+      <a class="btn" href="#work">View apps ↓</a>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="skills">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <div>
+        <div class="section-title">Toolkit</div>
+        <div class="section-sub">The stack behind every app on this page.</div>
+      </div>
+    </div>
+    <div class="skill-grid">
+      <div class="skill-chip"><b>Flutter / Dart</b>Core framework, 3+ yrs</div>
+      <div class="skill-chip"><b>Firebase</b>Auth, Firestore, FCM, Crashlytics, Storage</div>
+      <div class="skill-chip"><b>REST APIs</b>Integration &amp; consumption</div>
+      <div class="skill-chip"><b>State Mgmt</b>Provider</div>
+      <div class="skill-chip"><b>Auth0</b>OAuth &amp; phone OTP</div>
+      <div class="skill-chip"><b>Payments</b>Stripe, in-app purchase</div>
+      <div class="skill-chip"><b>Device APIs</b>Bluetooth, HealthKit, wearables</div>
+      <div class="skill-chip"><b>ML Kit</b>Face, object &amp; text detection</div>
+      <div class="skill-chip"><b>Offline Storage</b>SQLite</div>
+      <div class="skill-chip"><b>Media</b>Audio / video / PDF / ePub players</div>
+      <div class="skill-chip"><b>Maps &amp; Charts</b>Location &amp; data viz</div>
+      <div class="skill-chip"><b>MongoDB</b>Backend data layer</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <div>
+        <div class="section-title">Shipped apps</div>
+        <div class="section-sub">Live on the App Store and/or Play Store today — tap-through links go straight to the listings.</div>
+      </div>
+    </div>
+
+    <div class="phone-frame">
+      <div class="app-grid">
+
+        <div class="app-icon">
+          <div class="app-badge">O</div>
+          <div class="app-name">Let's Organic</div>
+          <div class="app-desc">Organic grocery e-commerce app for UAE shoppers — catalog, cart, delivery. Current role.</div>
+          <div class="app-tags"><span class="tag">Flutter</span><span class="tag">E-commerce</span><span class="tag">In-app purchase</span></div>
+          <div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.logicsyard.letsorganic" target="_blank">Play Store</a></div>
+        </div>
+
+        <div class="app-icon">
+          <div class="app-badge">B</div>
+          <div class="app-name">BaTorah</div>
+          <div class="app-desc">Torah lecture streaming platform — video/audio content, offline downloads, multi-language support.</div>
+          <div class="app-tags"><span class="tag">Flutter</span><span class="tag">Media streaming</span></div>
+          <div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.batorah.app" target="_blank">Play Store</a><a href="https://apps.apple.com/us/app/batorah/id6738301263" target="_blank">App Store</a></div>
+        </div>
+
+        <div class="app-icon">
+          <div class="app-badge">N</div>
+          <div class="app-name">NF1</div>
+          <div class="app-desc">Fitness training app with a proprietary Readiness Score, wearable sync via Bluetooth &amp; HealthKit.</div>
+          <div class="app-tags"><span class="tag">Terra SDK</span><span class="tag">Bluetooth</span><span class="tag">Subscriptions</span></div>
+          <div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.idzyns.nf1app" target="_blank">Play Store</a><a href="https://apps.apple.com/pk/app/nf1/id1541450335" target="_blank">App Store</a></div>
+        </div>
+
+        <div class="app-icon">
+          <div class="app-badge">A</div>
+          <div class="app-name">Aweliv</div>
+          <div class="app-desc">Smart-home rental discovery app connecting travellers to inspiring stay locations.</div>
+          <div class="app-tags"><span class="tag">Auth0</span><span class="tag">FCM</span></div>
+          <div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.awesome.living" target="_blank">Play Store</a><a href="https://apps.apple.com/us/app/aweliv-homes/id1625286416" target="_blank">App Store</a></div>
+        </div>
+
+        <div class="app-icon">
+          <div class="app-badge">V</div>
+          <div class="app-name">Vertex Inspector</div>
+          <div class="app-desc">Field asset-inspection tool — photo defect logging, client/project organisation, CSV reports.</div>
+          <div class="app-tags"><span class="tag">OTP auth</span><span class="tag">Offline SQLite</span></div>
+          <div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.alburraq.vertex" target="_blank">Play Store</a><a href="https://apps.apple.com/app/vertex-inspector/id1636897563" target="_blank">App Store</a></div>
+        </div>
+
+        <div class="app-icon">
+          <div class="app-badge">T</div>
+          <div class="app-name">Thrive</div>
+          <div class="app-desc">All-in-one wellness app — meditation, journaling, community, with Stripe-powered subscriptions.</div>
+          <div class="app-tags"><span class="tag">Stripe</span><span class="tag">Audio/PDF/ePub</span></div>
+          <div class="app-links"><a href="https://play.google.com/store/apps/details?id=thrive.uno" target="_blank">Play Store</a></div>
+        </div>
+
+        <div class="app-icon">
+          <div class="app-badge">H</div>
+          <div class="app-name">Hachzek</div>
+          <div class="app-desc">Religious learning platform with audio/video lectures, dynamic link sharing, and downloadable texts.</div>
+          <div class="app-tags"><span class="tag">Firestore</span><span class="tag">Dynamic Links</span></div>
+          <div class="app-links"><a href="https://apps.apple.com/us/app/hachzek/id1643146818" target="_blank">App Store</a></div>
+        </div>
+
+        <div class="app-icon">
+          <div class="app-badge">S</div>
+          <div class="app-name">Smusy</div>
+          <div class="app-desc">Job portal connecting seekers and employers — CV builder, job postings, application management.</div>
+          <div class="app-tags"><span class="tag">MongoDB</span></div>
+          <div class="app-links"></div>
+        </div>
+
+        <div class="app-icon">
+          <div class="app-badge">M</div>
+          <div class="app-name">The Move</div>
+          <div class="app-desc">Ticketing app for movies and local events, with easy discovery and one-tap booking.</div>
+          <div class="app-tags"><span class="tag">Firestore</span></div>
+          <div class="app-links"></div>
+        </div>
+
+        <div class="app-icon">
+          <div class="app-badge">P</div>
+          <div class="app-name">PrayerTime</div>
+          <div class="app-desc">Prayer time alerts and reminders with account sync and push notifications.</div>
+          <div class="app-tags"><span class="tag">Firebase Auth</span></div>
+          <div class="app-links"><a href="https://prayer-alert-time.web.app" target="_blank">Web app</a></div>
+        </div>
+
+        <div class="app-icon">
+          <div class="app-badge">S</div>
+          <div class="app-name">Snifx</div>
+          <div class="app-desc">Beach-safety app tracking water quality and weather to flag safe swim conditions.</div>
+          <div class="app-tags"><span class="tag">Maps</span><span class="tag">Charts</span></div>
+          <div class="app-links"></div>
+        </div>
+
+        <div class="app-icon">
+          <div class="app-badge">E</div>
+          <div class="app-name">E-Store</div>
+          <div class="app-desc">E-commerce management platform — inventory, order fulfilment, and customer support in one place.</div>
+          <div class="app-tags"><span class="tag">Firebase</span></div>
+          <div class="app-links"></div>
+        </div>
+
+        <div class="app-icon">
+          <div class="app-badge">ML</div>
+          <div class="app-name">ML-Kit Demo</div>
+          <div class="app-desc">Computer-vision showcase: face, object &amp; text detection, barcode scanning, pose tracking.</div>
+          <div class="app-tags"><span class="tag">Firebase MLKit</span></div>
+          <div class="app-links"><a href="https://github.com/alihassan711/Flutter-MLKIT.git" target="_blank">GitHub</a></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">03</span>
+      <div>
+        <div class="section-title">Experience</div>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-date">Feb 2026 — Present</div>
+      <div>
+        <div class="exp-role">IT / Mobile App Developer</div>
+        <div class="exp-co">Let's Organic — Dubai, UAE</div>
+        <div class="exp-desc">Building and maintaining the Let's Organic Flutter shopping app alongside IT support duties.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="big">Let's build your next app.</div>
+    <div class="contact-row">
+      <a class="btn primary" href="tel:+971556423655">📞 +971 55 642 3655</a>
+      <a class="btn" href="https://wa.me/971556423655" target="_blank">WhatsApp</a>
+    </div>
+    <div class="foot-note">Dubai, UAE — Open to freelance, contract &amp; full-time Flutter work</div>
+  </div>
+</footer>
+
+</body>
+</html>
