@@ -10,6 +10,8 @@
 <meta property="og:description" content="Flutter apps that ship to real users, plus day-to-day IT support for small businesses in Dubai. Available for freelance, contract and call-out work.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mazharhussain12.github.io/MazharPortfolio/">
+<meta property="og:image" content="https://mazharhussain12.github.io/MazharPortfolio/me.jpeg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://mazharhussain12.github.io/MazharPortfolio/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -144,6 +146,27 @@
   .prose{margin-top:18px;font-size:16.5px;color:var(--dim);max-width:62ch;}
   .prose strong{color:var(--ink);font-weight:600;}
   .prose p + p{margin-top:14px;}
+
+  /* ---------- about + portrait ---------- */
+  .about-grid{display:grid;gap:24px;margin-top:22px;align-items:start;}
+  .portrait{
+    max-width:260px;background:var(--surface);
+    border:1px solid var(--line);border-radius:18px;
+    padding:8px;box-shadow:var(--shadow);
+  }
+  .portrait img{
+    display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;
+    border-radius:12px;background:var(--paper);
+  }
+  .portrait figcaption{
+    font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;
+    color:var(--dim);text-align:center;padding:9px 4px 4px;line-height:1.5;
+  }
+  .about-grid .prose{margin-top:0;}
+  .about-grid.no-photo{grid-template-columns:1fr;}
+  @media (min-width:768px){
+    .about-grid{grid-template-columns:260px 1fr;gap:38px;}
+  }
 
   /* ---------- toolkit ---------- */
   .kit{display:grid;gap:12px;margin-top:24px;}
@@ -370,9 +393,20 @@
   <div class="wrap reveal">
     <div class="sec-head"><span class="sec-label">About</span><span class="sec-rule"></span></div>
     <h2 class="sec-title">I build apps people actually open every day</h2>
-    <div class="prose">
-      <p>I've spent five years turning ideas into shipped Flutter apps — fitness trackers syncing with wearables, e-commerce stores, and learning platforms streaming to thousands of listeners. The interesting part is rarely the first screen; it's <strong>clean state management, offline behaviour that holds up on a weak connection, and getting through App Store review</strong> without surprises.</p>
-      <p>Right now I build and maintain the Let's Organic shopping app in Dubai. The same role covers the company's IT — the tills, the network, the printers, the accounts — so alongside app work I take on <strong>IT support for other small businesses</strong> across the city.</p>
+
+    <div class="about-grid">
+
+      <!-- PHOTO: upload your image as me.jpeg to the repo root -->
+      <figure class="portrait">
+        <img src="me.jpeg" alt="Mazhar Hussain, app developer and IT support in Dubai" width="800" height="1000" loading="lazy" decoding="async" onerror="var g=this.closest('.about-grid');if(g)g.classList.add('no-photo');var f=this.closest('.portrait');if(f)f.remove();">
+        <figcaption>Mazhar Hussain<br>Dubai, UAE</figcaption>
+      </figure>
+
+      <div class="prose">
+        <p>I've spent five years turning ideas into shipped Flutter apps — fitness trackers syncing with wearables, e-commerce stores, and learning platforms streaming to thousands of listeners. The interesting part is rarely the first screen; it's <strong>clean state management, offline behaviour that holds up on a weak connection, and getting through App Store review</strong> without surprises.</p>
+        <p>Right now I build and maintain the Let's Organic shopping app in Dubai. The same role covers the company's IT — the tills, the network, the printers, the accounts — so alongside app work I take on <strong>IT support for other small businesses</strong> across the city.</p>
+      </div>
+
     </div>
   </div>
 </section>
