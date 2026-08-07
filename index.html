@@ -3,12 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mazhar Hussain — Flutter Mobile App Developer, Dubai</title>
-<meta name="description" content="Flutter developer in Dubai with 5+ years shipping cross-platform iOS and Android apps — fitness, e-commerce, media and field tools, live on the App Store and Play Store.">
+<title>Mazhar Hussain — App Developer &amp; IT Support, Dubai</title>
+<meta name="description" content="App developer and IT support in Dubai. 5+ years shipping Flutter apps to the App Store and Play Store, plus on-site IT support for small businesses — laptops, POS, networking, printers and business accounts.">
 <meta name="theme-color" content="#F1F4F8">
-<meta property="og:title" content="Mazhar Hussain — Flutter Mobile App Developer">
-<meta property="og:description" content="5+ years building Flutter apps that ship to real users on the App Store and Play Store. Based in Dubai, available for freelance and contract work.">
+<meta property="og:title" content="Mazhar Hussain — App Developer &amp; IT Support, Dubai">
+<meta property="og:description" content="Flutter apps that ship to real users, plus day-to-day IT support for small businesses in Dubai. Available for freelance, contract and call-out work.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://mazharhussain12.github.io/MazharPortfolio/">
+<link rel="canonical" href="https://mazharhussain12.github.io/MazharPortfolio/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -75,7 +77,7 @@
     letter-spacing:-.02em;white-space:nowrap;color:var(--accent);
   }
   .brand-role{display:none;font-family:var(--mono);font-size:11px;color:var(--dim);}
-  .navlinks{display:none;gap:24px;}
+  .navlinks{display:none;gap:22px;}
   .navlinks a{font-size:14px;color:var(--dim);font-weight:500;}
   .navlinks a:hover{color:var(--accent-deep);}
 
@@ -99,7 +101,9 @@
     text-wrap:balance;
   }
   h1 em{font-style:normal;color:var(--accent);}
-  .lede{margin-top:16px;font-size:14.5px;line-height:1.65;color:var(--dim);max-width:52ch;}
+  .lede{margin-top:16px;font-size:14.5px;line-height:1.65;color:var(--dim);max-width:54ch;}
+  .lede a{color:var(--accent-deep);font-weight:600;border-bottom:1px solid rgba(10,70,148,.3);}
+  .lede a:hover{border-bottom-color:var(--accent-deep);}
   .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;}
   .btn{
     display:inline-flex;align-items:center;justify-content:center;gap:8px;
@@ -111,6 +115,12 @@
   .btn:hover{transform:translateY(-1px);box-shadow:var(--shadow);border-color:#C6D1E0;}
   .btn.solid{background:var(--accent);border-color:var(--accent);color:#fff;}
   .btn.solid:hover{background:var(--accent-deep);border-color:var(--accent-deep);}
+  .btn.it{background:var(--accent-tint);border-color:#BBD1EE;color:var(--accent-deep);}
+  .btn.it:hover{background:#D6E5F9;border-color:var(--accent);}
+  .btn.call{background:#E3F2EF;border-color:#A6D7CD;color:#0B5A4E;}
+  .btn.call:hover{background:#D1E9E2;border-color:var(--health);}
+  .btn.cv{background:#ECEAF7;border-color:#C3BDE6;color:#3E3579;}
+  .btn.cv:hover{background:#DFDBF1;border-color:var(--media);}
   .btn svg{width:16px;height:16px;flex:none;}
 
   .stats{
@@ -125,7 +135,7 @@
   .stat span{font-family:var(--mono);font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim);}
 
   /* ---------- section shell ---------- */
-  .band{padding:46px 0;border-top:1px solid var(--line);}
+  .band{padding:46px 0;border-top:1px solid var(--line);scroll-margin-top:76px;}
   .sec-head{display:flex;align-items:center;gap:14px;margin-bottom:8px;}
   .sec-label{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);white-space:nowrap;}
   .sec-rule{flex:1;height:1px;background:var(--line);}
@@ -141,6 +151,32 @@
   .kit-card h3{font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:-.01em;margin-bottom:12px;}
   .chips{display:flex;flex-wrap:wrap;gap:7px;}
   .chip{font-family:var(--mono);font-size:11.5px;color:var(--dim);background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:5px 9px;}
+
+  /* ---------- services ---------- */
+  .svc{display:grid;gap:12px;margin-top:24px;}
+  .svc-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:16px;
+    padding:18px;box-shadow:var(--shadow);
+    display:flex;flex-direction:column;
+    transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+  }
+  .svc-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-hi);border-color:#CFDAE8;}
+  .svc-icon{
+    width:46px;height:46px;flex:none;border-radius:14px;
+    background:var(--accent-tint);color:var(--accent-deep);
+    display:grid;place-items:center;margin-bottom:14px;
+  }
+  .svc-icon svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
+  .svc-name{font-family:var(--display);font-weight:600;font-size:17px;letter-spacing:-.01em;}
+  .svc-desc{font-size:14.5px;color:var(--dim);margin-top:8px;flex:1;}
+  .svc-card .chips{margin-top:13px;}
+  .svc-note{
+    margin-top:12px;background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);box-shadow:var(--shadow);
+    padding:20px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;
+  }
+  .svc-note p{flex:1 1 300px;font-size:14.5px;color:var(--dim);}
+  .svc-note strong{color:var(--ink);font-weight:600;}
 
   /* ---------- work ---------- */
   .apps{display:grid;gap:12px;margin-top:24px;}
@@ -200,29 +236,39 @@
     background:radial-gradient(circle,rgba(15,98,201,.55),transparent 68%);
   }
   .contact h2{font-family:var(--display);font-weight:600;font-size:clamp(24px,6vw,36px);letter-spacing:-.02em;line-height:1.12;position:relative;}
-  .contact p{color:#A9BACE;margin-top:12px;max-width:46ch;font-size:15.5px;position:relative;}
+  .contact p{color:#A9BACE;margin-top:12px;max-width:48ch;font-size:15.5px;position:relative;}
   .contact .cta-row{position:relative;}
   .contact .btn{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.2);color:#fff;}
   .contact .btn:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);}
   .contact .btn.solid{background:#fff;border-color:#fff;color:var(--ink);}
   .contact .btn.solid:hover{background:#E6EEFB;border-color:#E6EEFB;}
+  .contact .btn.it{background:rgba(93,160,240,.22);border-color:rgba(140,192,250,.5);color:#D3E6FF;}
+  .contact .btn.it:hover{background:rgba(93,160,240,.34);border-color:rgba(140,192,250,.75);}
+  .contact .btn.call{background:rgba(26,168,144,.22);border-color:rgba(64,206,180,.5);color:#C6F1E7;}
+  .contact .btn.call:hover{background:rgba(26,168,144,.34);border-color:rgba(64,206,180,.75);}
+  .contact .btn.cv{background:rgba(133,120,224,.22);border-color:rgba(168,157,243,.5);color:#DED8FB;}
+  .contact .btn.cv:hover{background:rgba(133,120,224,.34);border-color:rgba(168,157,243,.75);}
   .foot{padding:26px 0 34px;text-align:center;font-family:var(--mono);font-size:11.5px;color:var(--dim);line-height:1.8;}
 
   /* ---------- mobile dock ---------- */
   .dock{
     position:fixed;left:0;right:0;bottom:0;z-index:30;
-    display:grid;grid-template-columns:repeat(3,1fr);gap:8px;
-    padding:9px 14px calc(9px + env(safe-area-inset-bottom));
+    display:grid;grid-template-columns:repeat(4,1fr);gap:5px;
+    padding:9px 10px calc(9px + env(safe-area-inset-bottom));
     background:rgba(255,255,255,.94);
     backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
     border-top:1px solid var(--line);
   }
   .dock a{
     display:flex;flex-direction:column;align-items:center;gap:3px;
-    font-size:11px;font-weight:600;color:var(--dim);padding:6px 2px;border-radius:10px;
+    font-size:10.5px;font-weight:600;color:var(--dim);padding:6px 1px;border-radius:10px;
+    text-align:center;line-height:1.2;white-space:nowrap;
   }
   .dock a svg{width:19px;height:19px;}
   .dock a.key{color:#fff;background:var(--accent);}
+  .dock a.d-it svg{color:var(--accent);}
+  .dock a.d-call svg{color:var(--health);}
+  .dock a.d-cv svg{color:var(--media);}
 
   /* ---------- motion ---------- */
   .js .reveal{opacity:0;transform:translateY(16px);}
@@ -237,6 +283,7 @@
   @media (min-width:600px){
     .wrap{padding-inline:28px;}
     .kit{grid-template-columns:repeat(2,1fr);}
+    .svc{grid-template-columns:repeat(2,1fr);}
     .apps{grid-template-columns:repeat(2,1fr);}
     .app{flex-direction:column;height:100%;}
     .app-body{display:flex;flex-direction:column;flex:1;width:100%;}
@@ -254,10 +301,12 @@
     .hero{padding:78px 0 66px;}
     .band{padding:76px 0;}
     .contact{padding:52px 44px;}
+    .svc-note{padding:24px 22px;}
     .lede{font-size:16px;}
   }
   @media (min-width:940px){
     .apps{grid-template-columns:repeat(3,1fr);}
+    .svc{grid-template-columns:repeat(3,1fr);}
     h1{font-size:58px;}
   }
 </style>
@@ -270,10 +319,11 @@
     <div class="brand">
       <span class="brand-mark" aria-hidden="true">M</span>
       <span class="brand-name">Mazhar Hussain</span>
-      <span class="brand-role">Flutter Developer · Dubai</span>
+      <span class="brand-role">App Developer &amp; IT Support · Dubai</span>
     </div>
     <nav class="navlinks" aria-label="Sections">
       <a href="#work">Work</a>
+      <a href="#services">IT Services</a>
       <a href="#toolkit">Toolkit</a>
       <a href="#career">Career</a>
       <a href="#contact">Contact</a>
@@ -287,18 +337,22 @@
   <div class="wrap">
     <span class="pill"><span class="dot"></span>Available for freelance &amp; contract</span>
     <h1>Flutter apps that <em>ship</em> — to real users, on real stores.</h1>
-    <p class="lede">Mobile app developer in Dubai. Five years of cross-platform work across fitness, health, e-commerce, field inspections and media — from the first line of Dart to store approval.</p>
+    <p class="lede">Mobile app developer in Dubai. Five years of cross-platform work across fitness, health, e-commerce, field inspections and media — from the first line of Dart to store approval. I also handle <a href="#services">day-to-day IT support</a> for small businesses around the city.</p>
 
     <div class="cta-row">
       <a class="btn solid" href="https://wa.me/971556423655" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .5-.1.7.5l1 2.4c.1.2.1.4 0 .6l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.7-.1l.9-1.1c.2-.2.4-.2.6-.1l2.2 1.1c.3.1.5.2.6.4.1.1.1.6-.1 1.3Z"/></svg>
         WhatsApp me
       </a>
-      <a class="btn" href="tel:+971556423655">
+      <a class="btn it" href="https://wa.me/971556423655?text=Hi%20Mazhar%2C%20I%20need%20IT%20support%20with%3A%20" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
+        Contact for IT support
+      </a>
+      <a class="btn call" href="tel:+971556423655">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
         +971 55 642 3655
       </a>
-      <a class="btn" href="cv.pdf" target="_blank" rel="noopener">
+      <a class="btn cv" href="cv.pdf" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
         Download CV
       </a>
@@ -307,7 +361,7 @@
     <div class="stats">
       <div class="stat"><b>14</b><span>Apps shipped</span></div>
       <div class="stat"><b>5+</b><span>Years in Flutter</span></div>
-      <div class="stat"><b class="alt">iOS +<br>Android</b><span>One codebase</span></div>
+      <div class="stat"><b class="alt">Apps +<br>IT support</b><span>Both covered</span></div>
     </div>
   </div>
 </section>
@@ -318,7 +372,7 @@
     <h2 class="sec-title">I build apps people actually open every day</h2>
     <div class="prose">
       <p>I've spent five years turning ideas into shipped Flutter apps — fitness trackers syncing with wearables, e-commerce stores, and learning platforms streaming to thousands of listeners. The interesting part is rarely the first screen; it's <strong>clean state management, offline behaviour that holds up on a weak connection, and getting through App Store review</strong> without surprises.</p>
-      <p>Right now I build and maintain the Let's Organic shopping app in Dubai, and I take on freelance and contract Flutter work alongside it.</p>
+      <p>Right now I build and maintain the Let's Organic shopping app in Dubai. The same role covers the company's IT — the tills, the network, the printers, the accounts — so alongside app work I take on <strong>IT support for other small businesses</strong> across the city.</p>
     </div>
   </div>
 </section>
@@ -490,6 +544,81 @@
   </div>
 </section>
 
+<section class="band" id="services">
+  <div class="wrap reveal">
+    <div class="sec-head"><span class="sec-label">IT Services</span><span class="sec-rule"></span></div>
+    <h2 class="sec-title">IT support that keeps the shop running</h2>
+    <p class="sec-sub">The other half of my day job. On-site across Dubai or sorted remotely — laptops, point-of-sale, networks and the accounts your business runs on.</p>
+
+    <div class="svc">
+
+      <article class="svc-card">
+        <div class="svc-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+        </div>
+        <div class="svc-name">Laptops, PCs &amp; printers</div>
+        <p class="svc-desc">Machines that won't start, run slow, overheat or refuse to print — diagnosed and repaired.</p>
+        <div class="chips"><span class="chip">Hardware faults</span><span class="chip">Windows &amp; macOS</span><span class="chip">Virus removal</span><span class="chip">Data recovery</span><span class="chip">Printer setup</span></div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7.5h8M8 11.5h8M8 15.5h4"/></svg>
+        </div>
+        <div class="svc-name">POS &amp; shop systems</div>
+        <p class="svc-desc">Point-of-sale installed, configured and kept alive — including the receipt printer, scanner and cash drawer.</p>
+        <div class="chips"><span class="chip">POS setup</span><span class="chip">Barcode scanners</span><span class="chip">Receipt printers</span><span class="chip">Inventory sync</span><span class="chip">Staff training</span></div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5.5 5.5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.4" r="1.1" fill="currentColor" stroke="none"/></svg>
+        </div>
+        <div class="svc-name">Internet &amp; networking</div>
+        <p class="svc-desc">Routers, Wi-Fi coverage and cabling sorted so the connection holds up across the whole floor.</p>
+        <div class="chips"><span class="chip">Wi-Fi coverage</span><span class="chip">Router config</span><span class="chip">Dead-zone fixes</span><span class="chip">Cabling</span><span class="chip">Guest networks</span></div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg>
+        </div>
+        <div class="svc-name">WhatsApp Business automation</div>
+        <p class="svc-desc">Set up so enquiries get answered even when nobody is at the counter — greetings, quick replies and a live catalogue.</p>
+        <div class="chips"><span class="chip">Auto-replies</span><span class="chip">Greeting messages</span><span class="chip">Product catalogue</span><span class="chip">Labels &amp; filters</span><span class="chip">Click-to-chat</span></div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M16 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="3.4"/><path d="M18 8.5v5M20.5 11h-5"/></svg>
+        </div>
+        <div class="svc-name">Business accounts &amp; email</div>
+        <p class="svc-desc">Every account a business needs, created and configured properly the first time — with recovery that actually works.</p>
+        <div class="chips"><span class="chip">Google Workspace</span><span class="chip">Business email</span><span class="chip">Cloud storage</span><span class="chip">Store listings</span><span class="chip">2-factor setup</span></div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.8 18.4h2.4"/></svg>
+        </div>
+        <div class="svc-name">Mobiles &amp; tablets</div>
+        <p class="svc-desc">Phones and tablets set up for work — mail, transfers between devices, and backups that run on their own.</p>
+        <div class="chips"><span class="chip">Device setup</span><span class="chip">Data transfer</span><span class="chip">Backups</span><span class="chip">Work email</span><span class="chip">App issues</span></div>
+      </article>
+
+    </div>
+
+    <div class="svc-note">
+      <p><strong>Not sure what's wrong?</strong> Describe it on WhatsApp and I'll tell you whether it's a quick remote fix or needs an on-site visit — no charge for that answer.</p>
+      <a class="btn solid" href="https://wa.me/971556423655?text=Hi%20Mazhar%2C%20I%20need%20IT%20support%20with%3A%20" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .5-.1.7.5l1 2.4c.1.2.1.4 0 .6l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.7-.1l.9-1.1c.2-.2.4-.2.6-.1l2.2 1.1c.3.1.5.2.6.4.1.1.1.6-.1 1.3Z"/></svg>
+        Ask on WhatsApp
+      </a>
+    </div>
+
+  </div>
+</section>
+
 <section class="band" id="toolkit">
   <div class="wrap reveal">
     <div class="sec-head"><span class="sec-label">Toolkit</span><span class="sec-rule"></span></div>
@@ -527,7 +656,7 @@
         <div class="job-date">Feb 2026 — Present</div>
         <div class="job-role">IT / Mobile App Developer</div>
         <div class="job-co">Let's Organic — Dubai, UAE</div>
-        <p class="job-desc">Building and maintaining the Let's Organic Flutter shopping app alongside IT support duties.</p>
+        <p class="job-desc">Building and maintaining the Let's Organic Flutter shopping app, and running the company's IT day to day — point-of-sale and store systems, networking, staff devices, printers and business accounts.</p>
       </div>
       <div class="job">
         <div class="job-date">Apr 2024 — Feb 2026</div>
@@ -574,12 +703,13 @@
   <div class="wrap reveal">
     <div class="sec-head"><span class="sec-label">Contact</span><span class="sec-rule"></span></div>
     <div class="contact">
-      <h2>Have an app in mind? Let's talk.</h2>
-      <p>Send me the idea and I'll come back with a realistic scope, timeline and the fastest route to a store-ready build.</p>
+      <h2>An app to build, or something that needs fixing?</h2>
+      <p>Send me the idea and I'll come back with a realistic scope and timeline. If it's an IT problem, describe it and I'll tell you what it takes to sort out.</p>
       <div class="cta-row">
         <a class="btn solid" href="https://wa.me/971556423655" target="_blank" rel="noopener">Message on WhatsApp</a>
-        <a class="btn" href="tel:+971556423655">+971 55 642 3655</a>
-        <a class="btn" href="cv.pdf" target="_blank" rel="noopener">Download CV</a>
+        <a class="btn it" href="https://wa.me/971556423655?text=Hi%20Mazhar%2C%20I%20need%20IT%20support%20with%3A%20" target="_blank" rel="noopener">Contact for IT support</a>
+        <a class="btn call" href="tel:+971556423655">+971 55 642 3655</a>
+        <a class="btn cv" href="cv.pdf" target="_blank" rel="noopener">Download CV</a>
       </div>
     </div>
   </div>
@@ -589,7 +719,7 @@
 
 <footer class="foot">
   <div class="wrap">
-    Mazhar Hussain — Flutter Developer, Dubai, UAE<br>
+    Mazhar Hussain — App Developer &amp; IT Support, Dubai, UAE<br>
     Open to freelance, contract and full-time work
   </div>
 </footer>
@@ -599,15 +729,37 @@
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .5-.1.7.5l1 2.4c.1.2.1.4 0 .6l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.7-.1l.9-1.1c.2-.2.4-.2.6-.1l2.2 1.1c.3.1.5.2.6.4.1.1.1.6-.1 1.3Z"/></svg>
     WhatsApp
   </a>
-  <a href="tel:+971556423655">
+  <a class="d-it" href="https://wa.me/971556423655?text=Hi%20Mazhar%2C%20I%20need%20IT%20support%20with%3A%20" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
+    IT Support
+  </a>
+  <a class="d-call" href="tel:+971556423655">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
     Call
   </a>
-  <a href="cv.pdf" target="_blank" rel="noopener">
+  <a class="d-cv" href="cv.pdf" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
     CV
   </a>
 </nav>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mazhar Hussain",
+  "jobTitle": "App Developer & IT Support",
+  "url": "https://mazharhussain12.github.io/MazharPortfolio/",
+  "telephone": "+971556423655",
+  "address": { "@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Education, Lahore" },
+  "knowsAbout": [
+    "Flutter app development", "iOS and Android apps", "IT support",
+    "Point of sale systems", "Computer repair", "Networking and Wi-Fi",
+    "Printer setup", "WhatsApp Business automation", "Business account setup"
+  ]
+}
+</script>
 
 <script>
   document.documentElement.classList.add('js');
